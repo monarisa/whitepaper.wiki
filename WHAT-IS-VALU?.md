@@ -1,1 +1,0 @@
-VALU is Japanese FinTech Servce.
