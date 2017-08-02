@@ -18,7 +18,7 @@ It is a HEDGEFUND which invest in Cryptocurrency to make people all over the wor
 
 Let's join our Pre-ICO.
 
-                                        Yamada Shuhei ― MONA-RISA CAPITAL Ltd. Founder
+                                      Yamada Shuhei ― MONA-RISA CAPITAL Ltd. Founder
 
 # MISSION
 
