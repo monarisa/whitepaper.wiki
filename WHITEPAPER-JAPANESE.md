@@ -1,4 +1,4 @@
-#INTRODUCTION
+# INTRODUCTION
 
 MONA-RISA　CAPITALは、ベリーズ国籍の暗号通貨ヘッジファンドです。
 
@@ -39,7 +39,7 @@ MONA-RISA CAPITAL Ltd.のファウンダーの山田修平は、17歳のとき�
 
 今、MONA-RISA CAPITALは5億ドルの運用資金調達を目指してクリスマスにトークンセールを予定しています。このPre-ICOは、我々が短期間で偉業を成し遂げるための、偉大なる一歩なのです。
 
-#SYSTEM
+# SYSTEM
 
 MONA-RISA CAPITAL Ltd.　は、ベリーズ国籍ですが、今後物理的なオフィスを構える予定は一切ありません。
 
@@ -53,7 +53,7 @@ MONA-RISA CAPITALのために働くチームには、MONARISAトークンが支�
 
 MONA-RISA　CAPITALが資金を増やすことに成功すれば、トークンの価値が上がり、投資家に収益が還元されます。
 
-#INVESTMENT STRATEGY
+# INVESTMENT STRATEGY
 
 わたしたちは、複雑怪奇な投資理論モデルを振りかざすことはありません。市場の非合理的な性質を利用する単純な戦略を用います。
 
@@ -77,7 +77,7 @@ ICOは、高速道路の運営会社から通行チケットを買い、代わ�
 
 上記の理由により、MONA-RISA CAPITALはクローズドエンド型ファンドです。MONARISAトークンを外部の取引所で換金することは可能ですが、我々がMONARISAトークンを買い戻すには、あなたは60日前までに申請する必要があります。あなたのトークン保有割合にファンドの総資産を掛けた金額から、あなたの利益の20%が運用手数料として引かれます。
 
-#TEAM
+# TEAM
 
 Yamada Shuhei
 MONA-RISA CAPITAL Ltd. Founder
